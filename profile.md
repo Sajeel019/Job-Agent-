@@ -1,11 +1,10 @@
-# My profile (sample: replace with your own)
+# My Professional Profile
 
-This repo is public, so do not put your phone number, email or home address here.
-
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
-- Languages: Urdu, English
+- **Name:** Sajeel
+- **City:** Hasan AbdalPakistan (looking for remote work)
+- **Looking for:** Junior Python Developer, AI/ML Intern, or AI Developer opportunities
+- **Education:** BS Artificial Intelligence Student
+- **Skills:** Python (Beginner), AI Tools, Prompt Engineering, Basic Web Development, Git, Problem-Solving
+- **Projects:** Python programming projects, AI-based academic projects, and AI-powered websites.
+- **Experience:** Beginner freelancer with an interest in developing practical AI and Python skills.
+- **Languages:** Urdu, English
